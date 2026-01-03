@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/hemk/AI_Explore/RAGBasedChatbot/{src,data,docs,tests})",
+      "Bash(mkdir -p /Users/hemk/AI_Explore/RAGBasedChatbot/src/{document_processor,embedding,retrieval,memory,ui})",
+      "Bash(mkdir -p /Users/hemk/AI_Explore/RAGBasedChatbot/data/{uploaded_docs,vector_store})"
+    ],
+    "deny": []
+  }
+}

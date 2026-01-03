@@ -1,0 +1,13 @@
+langchain
+langchain-community
+streamlit
+chromadb
+sentence-transformers
+transformers
+huggingface-hub
+pdfminer.six
+python-docx
+tiktoken
+pypdf
+rank-bm25
+python-dotenv
